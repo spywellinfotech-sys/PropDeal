@@ -55,6 +55,7 @@ jobs:
         with:
           name: PropDeal-apk
           path: PropDeal.apk
+          retention-days: 2
 
       - name: Release me APK daalo (phone se seedha download)
         uses: softprops/action-gh-release@v2
